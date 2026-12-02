@@ -114,6 +114,13 @@ If you:
 
 ☎️ Contact Midnight Tuning Directly - [Here](https://www.midnightuning.shop/)
 
+## 🤝 Recognized Contributors 
+A big thank you to these people, for contributions to this project:
+
+-Jason Bolger (And Ti Performance)
+
+-Steven Bruzzz (Contributor of 3BDC's current version)
+
 
 ## ⚠️ Emissions & Legal Compliance
 
